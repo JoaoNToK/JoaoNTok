@@ -1,6 +1,6 @@
-# João Neto - Front-end Software Engineer 👋
+# João Neto - Desenvolvimento Front-end👋
 
-Bem-vindo ao meu perfil! Sou um engenheiro de software focado em desenvolvimento front-end, apaixonado por criar interfaces de usuário dinâmicas, acessíveis e intuitivas. Com uma sólida base em HTML, CSS, e JavaScript, tenho experiência em frameworks modernos como React, além de trabalhar com gerenciamento de estado e otimização de desempenho.
+Bem-vindo ao meu perfil! Sou um desenvolvimento front-end, apaixonado por criar interfaces de usuário dinâmicas, acessíveis e intuitivas. Com uma sólida base em HTML, CSS, e JavaScript, tenho experiência em frameworks modernos como React, além de trabalhar com gerenciamento de estado e otimização de desempenho.
 
 ---
 
@@ -23,7 +23,7 @@ Aqui estão alguns dos meus projetos de destaque:
 
 ## 📫 Como me encontrar
 
-- **LinkedIn**: [João Neto](https://www.linkedin.com/in/jo%C3%A3o-neto-84593b30a/)
+- **LinkedIn**: [João Neto](www.linkedin.com/in/-joaoneto)
 - **GitHub**: [JoaoNTok](https://github.com/JoaoNToK)
 - **E-mail**: joaonetoneto1331@gmail.com
 
