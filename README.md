@@ -1,35 +1,27 @@
-# João Neto - Desenvolvimento Front-end👋
+# Olá, eu sou o João Batista Xavier Neto 👋
 
-Bem-vindo ao meu perfil! Sou um desenvolvimento front-end, apaixonado por criar interfaces de usuário dinâmicas, acessíveis e intuitivas. Com uma sólida base em HTML, CSS, e JavaScript, tenho experiência em frameworks modernos como React, além de trabalhar com gerenciamento de estado e otimização de desempenho.
+Estudante de **Análise e Desenvolvimento de Sistemas** (UniFAP) e desenvolvedor **front-end**, construindo interfaces responsivas, acessíveis e fáceis de usar.
 
----
+- 🎓 Formação em Desenvolvimento Fullstack — Digital College (2024)
+- 📚 Estudando FullStack PRO (HTML, CSS, JavaScript, React, Node.js) rumo ao meu primeiro estágio em 2027
+- 💼 Experiência anterior em atendimento ao cliente — comunicação e trabalho em equipe são meu forte
+- 📫 joaonetoneto1331@gmail.com · [LinkedIn](https://www.linkedin.com/in/-joaoneto/)
 
-## 🚀 Tecnologias & Ferramentas
+## 🛠️ Tecnologias
 
-- **Linguagens**: HTML5, CSS3, JavaScript, TypeScript
-- **Frameworks & Bibliotecas**: React, Redux, Material UI
-- **Ferramentas**: Git, Figma, VSCode
-- **Metodologias**: Agile (Scrum/Kanban), Clean Code
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
----
+## 🚀 Projetos em destaque
 
-## 💼 Projetos
-
-Aqui estão alguns dos meus projetos de destaque:
-
-1. **[Cardapio Online](cardapio-online-one-psi.vercel.app)** - Este projeto visa digitalizar o cardápio de um restaurante, permitindo que os clientes visualizem os itens disponíveis em tempo real diretamente de seus dispositivos móveis ou computadores. A aplicação foi construída utilizando React para a interface, com Material UI para um design moderno e responsivo.
-
----
-
-## 📫 Como me encontrar
-
-- **LinkedIn**: [João Neto](www.linkedin.com/in/-joaoneto)
-- **GitHub**: [JoaoNTok](https://github.com/JoaoNToK)
-- **E-mail**: joaonetoneto1331@gmail.com
-
-Sinta-se à vontade para entrar em contato e discutir projetos ou ideias. Vamos construir algo incrível juntos!
-
----
-
-> **Nota**: Este perfil está sempre evoluindo à medida que continuo aprendendo e desenvolvendo novas habilidades. Fique à vontade para acompanhar meu progresso!
-
+- **[Cardápio Online](https://github.com/JoaoNToK/CardapioOnline)** — cardápio digital interativo que monta o pedido e envia formatado para o WhatsApp do estabelecimento. HTML, CSS e JavaScript.
+- **[App Organizador](https://github.com/JoaoNToK/app-organizador)** — organizador completo de estudos, rotina, tarefas e projetos, construído sprint a sprint (em andamento).
+- **[GitHub Finder](https://github.com/JoaoNToK/github_finder)** — busca de perfis do GitHub consumindo a API pública. React + TypeScript.
+- **[Portfólio](https://github.com/JoaoNToK/My_Portfolio)** — meu portfólio pessoal em React + TypeScript.
